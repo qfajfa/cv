@@ -73,7 +73,27 @@ console.log(hello("Ivan"));
 
 ### CV Project
 
-Created CV using Markdown and GitHub Pages.
+Created a personal CV website using Markdown and GitHub Pages.
+
+Used technologies:
+
+- Git
+
+- GitHub
+
+- Markdown
+
+Project features:
+
+- Branch creation
+
+- Merge operations
+
+- GitHub Pages deployment
+
+Project link:
+
+https://github.com/qfajfa/cv
 
 ---
 
@@ -82,8 +102,24 @@ Created CV using Markdown and GitHub Pages.
 - University
 - Online courses
 
+### Courses
+
+- HTML & CSS Basics
+
+- JavaScript Basics
+
+- Git & GitHu
+
 ---
 
 ## English
 
-B1/B2 level.
+A2/B1 English level.
+
+I can:
+
+- read technical documentation
+
+- understand programming tutorials
+
+- communicate on everyday topics
