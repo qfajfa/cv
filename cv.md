@@ -3,26 +3,57 @@
 ## Contacts
 
 - Location: Vitebsk, Belarus
+- Phone: +905461165173
 - Email: ivan@gmail.com
 - GitHub: https://github.com/qfajfa
+- Discord: cake
 
 ---
 
 ## About Me
 
-I am a beginner frontend developer interested in programming and web development.
+I am a beginner frontend developer interested in web technologies and programming.
 
-I enjoy learning new technologies and improving my coding skills.
+I enjoy learning new technologies and improving my coding skills through educational projects and practice.
+
+My goal is to become a professional software developer and work on useful and interesting projects.
+
+My strengths include responsibility, communication skills, attention to detail, and willingness to learn.
+
 
 ---
 
 ## Skills
 
-- HTML
-- CSS
+### Programming Languages
+
 - JavaScript
+
+- HTML
+
+- CSS
+
+### Version Control
+
 - Git
+
 - GitHub
+
+### Development Tools
+
+- VS Code
+
+- Terminal
+
+- Markdown
+
+### Other Skills
+
+- Problem solving
+
+- Teamwork
+
+- Fast learning
 
 ---
 
